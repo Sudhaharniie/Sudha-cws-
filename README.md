@@ -37,3 +37,11 @@ I’m excited to learn **Cloud Web Services** because it is an important skill i
 ---
 
 *Let’s start learning and exploring!* 🚀
+
+---
+
+## Test Section
+This is a **test edit** to check if my README updates correctly on GitHub.  
+- Added a new bullet  
+- Changed some text  
+- ✅ Testing Markdown formatting
